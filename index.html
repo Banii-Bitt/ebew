@@ -58,8 +58,8 @@ input[type=file]{display:none}
   </div>
   <section class="terminal">
     <div class="heading">Starlit Reverie</div>
-    <div class="sub"><span>Talima, Cebu · Pixel portrait</span><span>360 × 400 PIXEL SCENE</span></div>
-    <div class="cmd">$ python starlit_reverie.py　　<span id="clock">01:05 / 02:00</span></div>
+    <div class="sub"><span>Talima, Cebu · Pixel portrait</span><span> PIXEL SCENE</span></div>
+    <div class="cmd">$ python starlit_reverie.py　　<span id="clock"> </span></div>
     <div class="music-visual" id="musicVisual" aria-label="Animasi musik">
       <div class="music-orbit orbit-one"></div>
       <div class="music-orbit orbit-two"></div>
@@ -102,14 +102,14 @@ if(characterSource.complete && characterSource.naturalWidth){
 function rect(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.ceil(w),Math.ceil(h))}
 function draw(){
  t+=.016;
- // deep blue night sky and distant horizon
+  
  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#07132d');g.addColorStop(.58,'#102c50');g.addColorStop(1,'#071629');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- // cahaya bulan lembut menyebar di langit dan permukaan laut
+
  let moonGlow=ctx.createRadialGradient(282,62,3,282,62,92);
  moonGlow.addColorStop(0,'#e6f4ffbb');moonGlow.addColorStop(.16,'#b8dcff66');
  moonGlow.addColorStop(.52,'#8bbce52b');moonGlow.addColorStop(1,'#8bbce500');
  ctx.fillStyle=moonGlow;ctx.fillRect(170,-30,190,205);
- // bulan sabit terang
+
  ctx.save();ctx.shadowColor='#d7edff';ctx.shadowBlur=24;
  ctx.fillStyle='#e7f2ff';ctx.beginPath();ctx.arc(282,62,17,0,Math.PI*2);ctx.fill();
  ctx.fillStyle='#142747';ctx.beginPath();ctx.arc(290,55,15,0,Math.PI*2);ctx.fill();
